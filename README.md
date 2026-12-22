@@ -137,6 +137,16 @@ Worked on global HR system integrations, connecting regional plants and translat
 
 ---
 
+## 🎧 GitRhythm · 2026 in contributions
+
+[![GitRhythm 2026 contribution calendar](assets/gitrhythm/gitrhythm-perfil-calendario-2026.svg)](https://github.com/sabbajohn/github-rhythm)
+
+[![GitRhythm 2026 seasonal activity](assets/gitrhythm/gitrhythm-perfil-temporadas-2026.svg)](https://github.com/sabbajohn/github-rhythm)
+
+*Snapshot from my public GitHub contribution calendar, 22 December 2026. Includes eligible contribution types and anonymized private contributions shared on my profile. [GitRhythm source](https://github.com/sabbajohn/github-rhythm).*
+
+---
+
 ## 📊 GitHub Stats
 
 <div>
